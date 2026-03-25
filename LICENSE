@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 九章法律AI帝国 (Jiuzhang Legal AI Empire)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+附加条款：
+
+1. 代码开源：本仓库中的代码（SKILL.md、工具定义等）遵循MIT许可证。
+
+2. 数据闭源：案例库、法规库等数据资产不在开源范围内，仅可通过ClawHub平台获取。
+
+3. 商业使用：欢迎使用本技能框架进行商业开发，但完整的案例数据需通过ClawHub授权获取。
+
+4. 归属声明：基于本技能开发的衍生作品，请保留原始的九章法律AI帝国署名。

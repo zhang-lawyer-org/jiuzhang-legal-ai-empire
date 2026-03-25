@@ -1,0 +1,30 @@
+# 闭源数据（不提交到GitHub）
+**/case-library.json
+**/validation-report.json
+**/full-cases/
+**/raw-data/
+
+# 敏感信息
+.env
+.env.local
+*.key
+*.pem
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 依赖
+node_modules/
+__pycache__/
+*.pyc
+
+# 日志
+*.log
+logs/
